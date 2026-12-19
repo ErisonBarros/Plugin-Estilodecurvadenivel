@@ -1,7 +1,5 @@
 # Curvas de Nível – Padrão Topográfico (QGIS)
----
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/erisonbarros/plugin-estilodecurvadenivel?utm_source=readme&utm_medium=badge)
----
+
 **Plugin para QGIS (Processing) que padroniza curvas de nível: separa curvas mestras e intermediárias com simbologia por regras e aplica rótulos curvos com buffer, conforme a convenção topográfica.**
 
 > **Estado:** versão 1.2.0 do plugin (pasta `curvas_padrao/`). O fluxo foi testado manualmente no QGIS 3.40.6 (Windows), conforme o [vídeo de demonstração](docs/USO.md); a formatação de cotas da 1.2.0 foi verificada fora do QGIS e ainda precisa ser conferida no QGIS. Ainda não há testes automatizados nem publicação no repositório oficial de complementos do QGIS.
@@ -31,7 +29,7 @@ O plugin faz isso numa única execução, pela Caixa de Ferramentas de Processam
 
 ### Demonstração em vídeo
 
-![Demonstração do plugin](assets/img/demo_curvas_de_nivel.gif)
+[![Demonstração do plugin no QGIS: curvas de nível padronizadas sobre a imagem de satélite](media/demo_curvas_de_nivel.gif)](https://erisonbarros.github.io/Plugin-Estilodecurvadenivel/docs/USO.html)
 
 O vídeo (47 s, sem áudio) mostra o fluxo completo no QGIS 3.40: abrir o algoritmo na Caixa de Ferramentas, preencher os parâmetros, executar e conferir o resultado com e sem a imagem de fundo. O passo a passo, com a minutagem de cada etapa, está em [Uso do plugin](docs/USO.md). Arquivo do vídeo: [`media/demo_curvas_de_nivel.mp4`](media/demo_curvas_de_nivel.mp4).
 
@@ -46,6 +44,12 @@ O vídeo (47 s, sem áudio) mostra o fluxo completo no QGIS 3.40: abrir o algori
 | Rotulagem | Somente mestras ou todas as curvas |
 | Formato da cota | Casas decimais automáticas pelo intervalo (5 m → `105 m`; 2,5 m → `102,5 m`), sem separador de milhar, com vírgula ou ponto decimal |
 | Dados preservados | Só o renderizador e a rotulagem da camada mudam. Não há escrita no arquivo de origem |
+
+### Arquitetura
+
+Esquema dos componentes do plugin e de como eles se conectam (clique para abrir a versão interativa):
+
+[![Diagrama de arquitetura do plugin](https://gitdiagram.com/erisonbarros/plugin-estilodecurvadenivel/diagram.png)](https://gitdiagram.com/erisonbarros/plugin-estilodecurvadenivel)
 
 ### Uso rápido
 
