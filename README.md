@@ -1,5 +1,7 @@
 # Curvas de Nível – Padrão Topográfico (QGIS)
-
+---
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/erisonbarros/plugin-estilodecurvadenivel?utm_source=readme&utm_medium=badge)
+---
 **Plugin para QGIS (Processing) que padroniza curvas de nível: separa curvas mestras e intermediárias com simbologia por regras e aplica rótulos curvos com buffer, conforme a convenção topográfica.**
 
 > **Estado:** versão 1.2.0 do plugin (pasta `curvas_padrao/`). O fluxo foi testado manualmente no QGIS 3.40.6 (Windows), conforme o [vídeo de demonstração](docs/USO.md); a formatação de cotas da 1.2.0 foi verificada fora do QGIS e ainda precisa ser conferida no QGIS. Ainda não há testes automatizados nem publicação no repositório oficial de complementos do QGIS.
