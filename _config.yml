@@ -1,0 +1,43 @@
+# Configuração do site GitHub Pages (Jekyll)
+# A página inicial é gerada automaticamente a partir do README.md
+# (plugin jekyll-readme-index, incluído no build do GitHub Pages).
+title: Curvas de Nível – Padrão Topográfico
+description: Plugin para QGIS (Processing) que padroniza curvas de nível, separa mestras e intermediárias com simbologia por regras e aplica rótulos curvos com buffer.
+lang: pt-BR
+# Layout próprio em _layouts/default.html (sem tema externo)
+repo: ErisonBarros/Plugin-Estilodecurvadenivel
+branch: erison.barros
+plugin_version: "1.2.0"
+qgis_min: "3.22"
+plugin_zip: curvas_padrao_qgis.zip
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+
+relative_links:
+  enabled: true
+  collections: false
+
+readme_index:
+  enabled: true
+  remove_originals: false
+
+titles_from_headings:
+  enabled: true
+  strip_title: false
+
+exclude:
+  - "*.py"
+  - "*.zip"
+  - curvas_padrao/
+  - CHANGELOG.md
+  - .gitignore
