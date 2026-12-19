@@ -31,7 +31,7 @@ O plugin faz isso numa única execução, pela Caixa de Ferramentas de Processam
 
 ### Demonstração em vídeo
 
-[![Resultado do plugin: curvas mestras cotadas e intermediárias atenuadas](assets/img/uso/poster.jpg)](https://erisonbarros.github.io/Plugin-Estilodecurvadenivel/docs/USO.html)
+![Demonstração do plugin](assets/img/demo_curvas_de_nivel.gif)
 
 O vídeo (47 s, sem áudio) mostra o fluxo completo no QGIS 3.40: abrir o algoritmo na Caixa de Ferramentas, preencher os parâmetros, executar e conferir o resultado com e sem a imagem de fundo. O passo a passo, com a minutagem de cada etapa, está em [Uso do plugin](docs/USO.md). Arquivo do vídeo: [`media/demo_curvas_de_nivel.mp4`](media/demo_curvas_de_nivel.mp4).
 
