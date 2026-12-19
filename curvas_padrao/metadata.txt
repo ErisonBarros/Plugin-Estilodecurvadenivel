@@ -1,0 +1,19 @@
+[general]
+name=Curvas de Nível - Padrão Topográfico
+qgisMinimumVersion=3.22
+description=Algoritmo de Processamento que padroniza a simbologia e os rótulos de curvas de nível (mestras e intermediárias).
+version=1.2.0
+author=Erison Rosa de Oliveira Barros (UFPE/DECART)
+email=erison.barros@ufpe.br
+about=Adiciona à Caixa de Ferramentas de Processamento o algoritmo "Padronizar curvas de nível (simbologia e labels)". Identifica as curvas mestras pelo intervalo informado, aplica simbologia por regras (mestras mais espessas e intermediárias mais finas) e configura rótulos curvos com sufixo de unidade e buffer branco. Altera somente o estilo da camada; geometria e atributos não são modificados.
+homepage=https://erisonbarros.github.io/Plugin-Estilodecurvadenivel/
+tracker=https://github.com/ErisonBarros/Plugin-Estilodecurvadenivel/issues
+repository=https://github.com/ErisonBarros/Plugin-Estilodecurvadenivel
+tags=curvas de nível,contour,topografia,cartografia,simbologia,rótulos,processing
+category=Vector
+icon=icon.svg
+experimental=False
+deprecated=False
+changelog=1.2.0 - Cota com casas decimais automáticas pelo intervalo (corrige 2,5 m rotulado como 103 m), sem separador de milhar e com vírgula ou ponto decimal.
+ 1.1.2 - Corrige parameterAsBool sem context (TypeError); execução na thread principal (FlagNoThreading); localização da camada do projeto por ID, nome ou fonte; ícone e metadados do repositório.
+ 1.1.0 - Versão inicial do algoritmo de Processamento.
